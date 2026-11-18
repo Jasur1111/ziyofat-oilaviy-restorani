@@ -1,12 +1,12 @@
 import React from 'react'
 import Footer from '../companents/Footer'
-
+import rasm1 from '../assets/rasm5.jpg'
 const National = () => {
   return (
     <div className="w-full bg-[#173D30] text-white ">
-      <div className='text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
-
-  <p>
+      <div className=' flex  items-center text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
+    <div>
+      <p>
     <h1 className='font-bold text-2xl md:text-3xl flex justify-center text-center'>Milliy taomlar haqida umumiy ma'lumot</h1>
     <br />
     Milliy taomlar — har bir xalqning tarixi, madaniyati, urf-odatlari va turmush tarzini aks ettiruvchi o‘ziga xos taomlardir. O‘zbek milliy oshxonasi dunyodagi eng mazali va boy oshxonalardan biri hisoblanadi. U o‘zining xilma-xil taomlari, betakror ta'mi, xushbo‘y hidi va tayyorlanish an'analari bilan mashhur. O‘zbek milliy taomlari asrlar davomida shakllanib, avloddan-avlodga o‘tib kelgan.
@@ -17,6 +17,10 @@ const National = () => {
     <br /><br />
     Xulosa qilib aytganda, milliy taomlarimiz xalqimizning boy tarixi, madaniyati va an'analarini namoyon etadi. O‘zbek milliy oshxonasi nafaqat mamlakatimizda, balki dunyoning ko‘plab davlatlarida ham qadrlanadi. Milliy taomlarimizni asrab-avaylash, ularni kelajak avlodlarga yetkazish va dunyoga tanitish har birimiz uchun muhimdir.
   </p>
+    </div>
+  <div>
+    <img className='h-[400px] w-[1500px] mt-6 ml-5 rounded-2xl' src={rasm1} alt="" />
+  </div>
 </div>
       <div className="w-full  px-5 py-6 bg-[#173D30] text-white">
         <div className="flex w-full items-center gap-3">

@@ -6,7 +6,7 @@ const Home = () => {
   return (
     <div className='bg-[#173D30] text-white'>
       <div>
-        <img  src={ziyofat} alt="" />
+        <img src={ziyofat} alt="" />
       </div>
       <div className='mt-30 bg-[#173D30]'>
         <div className="w-full  px-5 py-6 mt-4 bg-[#173D30]">
@@ -156,7 +156,10 @@ const Home = () => {
               Norin
             </p>
             <p className="mt-1 text-xl text-gray-400">xxxx г</p>
-            <Link to="/nat" className="group mx-auto flex w-[160px] items-center justify-center rounded-2xl border border-[#D4A64A] bg-[#123C2F] px-5 py-3 text-2xl font-bold text-white shadow-lg shadow-[#123C2F]/20 transition-all duration-300 hover:-translate-y-1 hover:border-[#F1CD79] hover:bg-[#1B513F] hover:text-[#F1CD79] hover:shadow-xl active:translate-y-0" >   Yana </Link>
+
+            <Link to="/nat" className=" group mx-auto flex w-[160px] items-center justify-center rounded-2xl border border-[#D4A64A] bg-[#123C2F] px-5 py-3 text-2xl font-bold text-white shadow-lg  shadow-[#123C2F]/20 transition-all duration-300 hover:-translate-y-1 hover:border-[#F1CD79] hover:bg-[#1B513F] hover:text-[#F1CD79] hover:shadow-xl active:translate-y-0" >   Yana </Link>
+
+
           </div>
 
         </div>

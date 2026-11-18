@@ -21,7 +21,7 @@ const Header = () => {
         </nav>
 
         <div className='hidden lg:block mr-4 text-xl font-bold'>
-          <p>test</p>
+          <p>+998-93-273-58-38</p>
         </div>
 
         <button

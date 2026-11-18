@@ -1,12 +1,12 @@
 import React from 'react'
 import Footer from '../companents/Footer'
-
+import rasm1 from '../assets/rasm7.jpg'
 const Drinks = () => {
   return (
     <div className='bg-[#173D30] text-white'>
-      <div className='text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
-
-  <p>
+      <div className=' flex items-center text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
+    <div>
+    <p>
     <h1 className='font-bold text-2xl md:text-3xl flex justify-center text-center'>Ichimliklar haqida umumiy ma'lumot</h1>
     <br />
     Ichimliklar inson kundalik hayotida muhim o‘rin tutadigan mahsulotlardan biridir. Ular organizmni suyuqlik bilan ta'minlash, chanqoqni qondirish va taomlanish jarayonini yanada yoqimli qilish uchun iste'mol qilinadi. Ichimliklar turli xil meva, sabzavot, sut, choy, qahva va boshqa tabiiy mahsulotlardan tayyorlanadi. Har bir xalqning o‘ziga xos milliy ichimliklari mavjud bo‘lib, ular milliy madaniyat va urf-odatlarning bir qismi hisoblanadi.
@@ -17,6 +17,10 @@ const Drinks = () => {
     <br /><br />
     Xulosa qilib aytganda, ichimliklar inson hayotida muhim ahamiyatga ega. Ular chanqoqni qondirish, organizmni suyuqlik bilan ta'minlash va dasturxonni yanada boyitishga xizmat qiladi. Turli xil ichimliklarni me'yorida iste'mol qilish va kundalik hayotda toza suv ichishga e'tibor berish muhimdir.
   </p>
+    </div>  
+  <div>
+    <img className='w-[1500px] ml-5 rounded-2xl' src={rasm1} alt="" />
+  </div>
 </div>
       <div className="w-full  px-5 py-6 bg-[#173D30] mt-4">
         <div className="flex w-full items-center gap-3 bg-[#173D30]">

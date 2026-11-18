@@ -1,8 +1,8 @@
 import React from 'react';
-
+import rasm1 from '../assets/rasm3.jpg'
 const About = () => {
   return (
-    <div className=" py-16 px-4 sm:px-6 lg:px-8 font-sans  bg-[#173D30] text-white">
+    <div className=" gap-4 flex items-center py-16 px-4 sm:px-6 lg:px-8 font-sans  bg-[#173D30] text-white">
       <div className="max-w-5xl mx-auto">
         
         
@@ -97,6 +97,9 @@ const About = () => {
 
         </div>
 
+      </div>
+      <div>
+        <img className='h-[830px]' src={rasm1} alt="" />
       </div>
     </div>
   );
