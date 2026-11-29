@@ -5,10 +5,15 @@ import Footer from '../companents/Footer'
 const Home = () => {
   return (
     <div className='bg-[#173D30] text-white'>
-      <div>
-        <img src={ziyofat} alt="" />
-      </div>
-      <div className='mt-30 bg-[#173D30]'>
+     <div className="ziyofat-wrap">
+      <img
+        className="ziyofat-img"
+        src={ziyofat}
+        alt="Ziyofat"
+        loading="lazy"
+      />
+    </div>
+      <div className='mt-0 bg-[#173D30]'>
         <div className="w-full  px-5 py-6 mt-4 bg-[#173D30]">
           <div className="flex w-full items-center gap-3 ">
             <div className="h-px flex-1 bg-orange-300"></div>

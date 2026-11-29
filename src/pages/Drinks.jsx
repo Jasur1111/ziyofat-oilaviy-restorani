@@ -4,24 +4,37 @@ import rasm1 from '../assets/rasm7.jpg'
 const Drinks = () => {
   return (
     <div className='bg-[#173D30] text-white'>
-      <div className=' flex items-center text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
-    <div>
-    <p>
-    <h1 className='font-bold text-2xl md:text-3xl flex justify-center text-center'>Ichimliklar haqida umumiy ma'lumot</h1>
-    <br />
-    Ichimliklar inson kundalik hayotida muhim o‘rin tutadigan mahsulotlardan biridir. Ular organizmni suyuqlik bilan ta'minlash, chanqoqni qondirish va taomlanish jarayonini yanada yoqimli qilish uchun iste'mol qilinadi. Ichimliklar turli xil meva, sabzavot, sut, choy, qahva va boshqa tabiiy mahsulotlardan tayyorlanadi. Har bir xalqning o‘ziga xos milliy ichimliklari mavjud bo‘lib, ular milliy madaniyat va urf-odatlarning bir qismi hisoblanadi.
-    <br /><br />
-    Ichimliklar asosan issiq va sovuq turlarga bo‘linadi. Issiq ichimliklarga choy, qahva, kakao va turli o‘simlik damlamalari kiradi. Sovuq ichimliklarga esa meva sharbatlari, kompot, limonad, mors, muzdek choy va turli mevali kokteyllar kiradi. Har bir ichimlik o‘zining ta'mi, tayyorlanish usuli va tarkibi bilan farqlanadi.
-    <br /><br />
-    O‘zbek xalqining kundalik hayotida choy alohida o‘rin egallaydi. Ko‘k choy va qora choy eng ko‘p iste'mol qilinadigan ichimliklar hisoblanadi. Choy mehmon kutishda, oilaviy suhbatlarda va ovqatlanish vaqtida dasturxonga tortiladi. Shuningdek, qatiq, ayron, chalop va turli mevali sharbatlar ham xalqimiz orasida mashhur. Ayniqsa, yozning issiq kunlarida salqin ichimliklar chanqoqni qondirishda muhim ahamiyatga ega.
-    <br /><br />
-    Xulosa qilib aytganda, ichimliklar inson hayotida muhim ahamiyatga ega. Ular chanqoqni qondirish, organizmni suyuqlik bilan ta'minlash va dasturxonni yanada boyitishga xizmat qiladi. Turli xil ichimliklarni me'yorida iste'mol qilish va kundalik hayotda toza suv ichishga e'tibor berish muhimdir.
-  </p>
-    </div>  
-  <div>
-    <img className='w-[1500px] ml-5 rounded-2xl' src={rasm1} alt="" />
-  </div>
-</div>
+      <section className="flex flex-col md:flex-row items-center gap-6 md:gap-10 text-white w-full max-w-[1500px] mx-auto p-4 md:p-6">
+        <div className="w-full md:w-1/2">
+          <h1 className="font-bold text-2xl md:text-3xl text-center mb-4">
+            Ichimliklar haqida umumiy ma'lumot
+          </h1>
+
+          <div className="space-y-4 text-sm sm:text-base leading-relaxed">
+            <p>
+              Ichimliklar inson kundalik hayotida muhim o‘rin tutadigan mahsulotlardan biridir. Ular organizmni suyuqlik bilan ta'minlash, chanqoqni qondirish va taomlanish jarayonini yanada yoqimli qilish uchun iste'mol qilinadi. Ichimliklar turli xil meva, sabzavot, sut, choy, qahva va boshqa tabiiy mahsulotlardan tayyorlanadi. Har bir xalqning o‘ziga xos milliy ichimliklari mavjud bo‘lib, ular milliy madaniyat va urf-odatlarning bir qismi hisoblanadi.
+            </p>
+            <p>
+              Ichimliklar asosan issiq va sovuq turlarga bo‘linadi. Issiq ichimliklarga choy, qahva, kakao va turli o‘simlik damlamalari kiradi. Sovuq ichimliklarga esa meva sharbatlari, kompot, limonad, mors, muzdek choy va turli mevali kokteyllar kiradi. Har bir ichimlik o‘zining ta'mi, tayyorlanish usuli va tarkibi bilan farqlanadi.
+            </p>
+            <p>
+              O‘zbek xalqining kundalik hayotida choy alohida o‘rin egallaydi. Ko‘k choy va qora choy eng ko‘p iste'mol qilinadigan ichimliklar hisoblanadi. Choy mehmon kutishda, oilaviy suhbatlarda va ovqatlanish vaqtida dasturxonga tortiladi. Shuningdek, qatiq, ayron, chalop va turli mevali sharbatlar ham xalqimiz orasida mashhur. Ayniqsa, yozning issiq kunlarida salqin ichimliklar chanqoqni qondirishda muhim ahamiyatga ega.
+            </p>
+            <p>
+              Xulosa qilib aytganda, ichimliklar inson hayotida muhim ahamiyatga ega. Ular chanqoqni qondirish, organizmni suyuqlik bilan ta'minlash va dasturxonni yanada boyitishga xizmat qiladi. Turli xil ichimliklarni me'yorida iste'mol qilish va kundalik hayotda toza suv ichishga e'tibor berish muhimdir.
+            </p>
+          </div>
+        </div>
+
+        <div className="w-full md:w-1/2">
+          <img
+            className="w-full h-64 sm:h-80 md:h-[500px] object-cover rounded-2xl"
+            src={rasm1}
+            alt="Ichimliklar"
+            loading="lazy"
+          />
+        </div>
+      </section>
       <div className="w-full  px-5 py-6 bg-[#173D30] mt-4">
         <div className="flex w-full items-center gap-3 bg-[#173D30]">
           <div className="h-px flex-1 bg-orange-300 "></div>
@@ -157,7 +170,7 @@ const Drinks = () => {
           </p>
           <p className="mt-1 text-2xl text-gray-400">xxxx г</p>
         </div>
-      
+
       </div>
       <Footer />
     </div>

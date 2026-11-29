@@ -12,7 +12,7 @@ const Footer = () => {
                 </div>
                 <div className='text-lg md:text-2xl'>
                     <p className='text-white'>Biz bilan bog'laning</p>
-                    <p className='text-white'>Telefon raqamimiz: 93-273-58-38</p>
+                    <p className='text-white'>Telefon raqamimiz: 95-146-11-11</p>
                     <p className='text-white'>Instagram sahifamiz</p>
                     <p className='text-white'>Telegram kanalimiz</p>
                 </div>

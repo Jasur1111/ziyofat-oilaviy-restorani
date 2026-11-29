@@ -5,24 +5,37 @@ import rasm1 from '../assets/rasm4.jpg'
 const Yevropa = () => {
   return (
     <div className="w-full bg-[#173D30]  text-white">
-      <div className=' flex text-white w-full max-w-[1500px] mx-auto p-4 md:p-6'>
-        <div>
-          <p>
-            <h1 className='font-bold text-2xl md:text-3xl flex justify-center text-center'> Yevropa taomlari haqida umumiy ma'lumot</h1>
-            <br />
-            Yevropa taomlari — Yevropa mamlakatlarining milliy madaniyati, urf-odatlari va tarixini aks ettiruvchi turli xil mazali taomlar majmuasidir. Yevropa oshxonasi dunyodagi eng mashhur oshxonalardan biri hisoblanadi. Uning taomlari o‘zining betakror ta'mi, chiroyli ko‘rinishi, tayyorlanish usullari va mahsulotlar xilma-xilligi bilan ajralib turadi. Yevropa oshxonasi asosan go‘sht, baliq, sabzavot, kartoshka, pishloq, un mahsulotlari va turli ziravorlardan foydalanishga asoslangan.
-            <br /><br />
-            Yevropa mamlakatlarining har biri o‘ziga xos milliy taomlarga ega. Masalan, Italiya oshxonasi pitsa, pasta va lazanya kabi taomlari bilan mashhur. Fransiya oshxonasi kruassan, piyozli sho‘rva, turli pishloqlar va nafis desertlari bilan tanilgan. Germaniya oshxonasida kolbasa, kartoshkali taomlar va go‘shtli mahsulotlar keng tarqalgan. Ispaniya oshxonasida esa paelya, gazpacho va turli dengiz mahsulotlaridan tayyorlangan taomlar mashhur. Angliya oshxonasida fish and chips, turli piroglar va go‘shtli taomlar alohida o‘rin egallaydi.
-            <br /><br />
-            Yevropa taomlarini tayyorlashda turli xil mahsulotlardan foydalaniladi. Go‘sht, baliq, sabzavot, guruch, makaron, kartoshka, tuxum, sut va pishloq eng ko‘p ishlatiladigan mahsulotlar hisoblanadi. Taomlarga o‘ziga xos ta'm berish uchun zaytun moyi, sariyog‘, sarimsoq, ko‘katlar va turli ziravorlar qo‘shiladi. Yevropa oshxonasida taomlarning nafaqat mazasi, balki tashqi ko‘rinishi va dasturxonga tortilishiga ham katta e'tibor beriladi.
-            <br /><br />
-            Xulosa qilib aytganda, Yevropa taomlari o‘zining boy tarixi, turli xil retseptlari, mazali ta'mi va chiroyli bezatilishi bilan butun dunyoda mashhurdir. Ular zamonaviy restoranlar menyusida muhim o‘rin egallaydi va turli mamlakatlarning oshxona madaniyatini yaqindan tanish imkonini beradi.
-          </p>
-        </div>
-        <div>
-          <img className='h-[450px] w-[900px]' src={rasm1} alt="" />
-        </div>
-      </div>
+      <section className="flex flex-col md:flex-row items-center gap-6 md:gap-10 text-white w-full max-w-[1500px] mx-auto p-4 md:p-6">
+  <div className="w-full md:w-1/2">
+    <h1 className="font-bold text-2xl md:text-3xl text-center mb-4">
+      Yevropa taomlari haqida umumiy ma'lumot
+    </h1>
+
+    <div className="space-y-4 text-sm sm:text-base leading-relaxed">
+      <p>
+        Yevropa taomlari — Yevropa mamlakatlarining milliy madaniyati, urf-odatlari va tarixini aks ettiruvchi turli xil mazali taomlar majmuasidir. Yevropa oshxonasi dunyodagi eng mashhur oshxonalardan biri hisoblanadi. Uning taomlari o‘zining betakror ta'mi, chiroyli ko‘rinishi, tayyorlanish usullari va mahsulotlar xilma-xilligi bilan ajralib turadi. Yevropa oshxonasi asosan go‘sht, baliq, sabzavot, kartoshka, pishloq, un mahsulotlari va turli ziravorlardan foydalanishga asoslangan.
+      </p>
+      <p>
+        Yevropa mamlakatlarining har biri o‘ziga xos milliy taomlarga ega. Masalan, Italiya oshxonasi pitsa, pasta va lazanya kabi taomlari bilan mashhur. Fransiya oshxonasi kruassan, piyozli sho‘rva, turli pishloqlar va nafis desertlari bilan tanilgan. Germaniya oshxonasida kolbasa, kartoshkali taomlar va go‘shtli mahsulotlar keng tarqalgan. Ispaniya oshxonasida esa paelya, gazpacho va turli dengiz mahsulotlaridan tayyorlangan taomlar mashhur. Angliya oshxonasida fish and chips, turli piroglar va go‘shtli taomlar alohida o‘rin egallaydi.
+      </p>
+      <p>
+        Yevropa taomlarini tayyorlashda turli xil mahsulotlardan foydalaniladi. Go‘sht, baliq, sabzavot, guruch, makaron, kartoshka, tuxum, sut va pishloq eng ko‘p ishlatiladigan mahsulotlar hisoblanadi. Taomlarga o‘ziga xos ta'm berish uchun zaytun moyi, sariyog‘, sarimsoq, ko‘katlar va turli ziravorlar qo‘shiladi. Yevropa oshxonasida taomlarning nafaqat mazasi, balki tashqi ko‘rinishi va dasturxonga tortilishiga ham katta e'tibor beriladi.
+      </p>
+      <p>
+        Xulosa qilib aytganda, Yevropa taomlari o‘zining boy tarixi, turli xil retseptlari, mazali ta'mi va chiroyli bezatilishi bilan butun dunyoda mashhurdir. Ular zamonaviy restoranlar menyusida muhim o‘rin egallaydi va turli mamlakatlarning oshxona madaniyatini yaqindan tanish imkonini beradi.
+      </p>
+    </div>
+  </div>
+
+  <div className="w-full md:w-1/2">
+    <img
+      className="w-full h-64 sm:h-80 md:h-[450px] object-cover rounded-2xl"
+      src={rasm1}
+      alt="Yevropa taomlari"
+      loading="lazy"
+    />
+  </div>
+</section>
       <div className="w-full  px-5 py-6 bg-[#173D30]">
         <div className="flex w-full items-center gap-3 bg-[#173D30]">
           <div className="h-px flex-1 bg-orange-300 "></div>
