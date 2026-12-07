@@ -18,7 +18,7 @@ const Home = () => {
           <div className="flex w-full items-center gap-3 ">
             <div className="h-px flex-1 bg-orange-300"></div>
 
-            <h2 className="whitespace-nowrap text-xl font-semibold text-black md:text-2xl">
+            <h2 className="whitespace-nowrap text-xl font-semibold text-white md:text-2xl">
               Yevropa Taomlari
             </h2>
 
@@ -94,7 +94,7 @@ const Home = () => {
           <div className="flex w-full items-center gap-3">
             <div className="h-px flex-1 bg-orange-300"></div>
 
-            <h2 className="whitespace-nowrap text-xl font-semibold text-black md:text-2xl">
+            <h2 className="whitespace-nowrap text-xl font-semibold text-white md:text-2xl">
               Milliy Taomlar
             </h2>
 
@@ -172,7 +172,7 @@ const Home = () => {
           <div className="flex w-full items-center gap-3">
             <div className="h-px flex-1 bg-orange-300"></div>
 
-            <h2 className="whitespace-nowrap text-xl font-semibold text-black md:text-2xl">
+            <h2 className="whitespace-nowrap text-xl font-semibold text-white md:text-2xl">
               Shashliklar
             </h2>
 
